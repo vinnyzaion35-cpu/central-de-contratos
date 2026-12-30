@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "regions": ["gru1"],
+  "functions": { "src/app/api/avisar/route.ts": { "experimentalTriggers": [{ "type": "schedule/v1beta" }] } },
+  "schedules": { "lembrete": { "schedule": "0 21 * * *", "timezone": "America/Sao_Paulo", "function": "api/avisar" } }
+}
